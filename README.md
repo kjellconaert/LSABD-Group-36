@@ -7,6 +7,8 @@ This repository contains a Jupyter notebook, a Python requirements file, and the
 ```text
 LSABD_dataset2_project/
 ├── data/
+│   ├── annotation/
+│   │   ├── Homo_sapiens.GRCh37.75.gtf
 │   ├── GSE80655_counts.csv
 │   └── GSE80655_metadata.csv
 ├── results/
@@ -18,7 +20,7 @@ LSABD_dataset2_project/
 └── README.md
 ```
 
-The two supplied CSV files are included in `data/`. The PDFs do not need to be in this directory; they are referenced in the notebook's methodology notes.
+The two supplied CSV files should be put inside `data/`, and the externally downloaded annotation data inside `annotation`, download of the file can be found inside the code. The PDFs do not need to be in this directory; they are referenced in the notebook's methodology notes.
 
 
 ## 2. Create a Python 3.11 environment (Fedora Linux / KDE)
